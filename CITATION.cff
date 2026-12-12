@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: BridgeSpace AI-assisted teen culture exchange MVP
+message: If you use this educational prototype, cite the repository and preserve the safety and data-source notices.
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Amily
+    roles:
+      - author
+  - family-names: Xiao
+    given-names: Qingyang
+    name-suffix: Dr.
+    roles:
+      - mentor
+version: 0.4.0
+date-released: 2026-09-14
+repository-code: https://github.com/qxiao2ub/BridgeSpace-AI-assisted-teen-culture-exchange-App
+url: https://bridgespace-ai-assisted-teen-culture-exchange-app.streamlit.app/
+license: MIT
