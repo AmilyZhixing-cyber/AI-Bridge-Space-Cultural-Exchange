@@ -5,7 +5,7 @@
 
 ## Project links
 
-- **Live Streamlit app:** https://bridgespace-ai-assisted-teen-culture-exchange-app.streamlit.app/
+- **Live Streamlit app:** https://ai-bridge-space-cultural-exchange.streamlit.app/
 - **GitHub repository:** https://github.com/qxiao2ub/BridgeSpace-AI-assisted-teen-culture-exchange-App
 
 BridgeSpace is an educational and portfolio prototype for respectful cross-cultural conversations among teenagers. Its interface adapts the supplied Lovable **Quiet** design into native Streamlit components, with a warm neutral visual system, story-focused prompt cards, topic discovery, explainable AI assistance, and newly added social-conversation functions.
